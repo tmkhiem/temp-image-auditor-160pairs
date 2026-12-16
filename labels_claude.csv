@@ -1,0 +1,161 @@
+pair_id,true_ok,false_ok,note,auditor
+34,1,1,,claude
+145,1,1,,claude
+216,1,1,,claude
+205,1,1,,claude
+195,1,1,,claude
+16,1,1,,claude
+65,0,0,3 keyboards visible: VIC-20 plus partial one at right and one on lower shelf,claude
+30,?,?,only one car (white SUV) clearly visible in mirror; possible second too small to confirm,claude
+126,1,1,,claude
+194,1,1,,claude
+115,1,1,,claude
+120,1,1,,claude
+166,1,1,,claude
+97,1,1,,claude
+201,1,1,,claude
+53,?,1,single concrete unit with two lids/compartments; whether it is two bins is ambiguous,claude
+24,?,?,limb count ambiguous; 4-6 major limbs depending on what counts as foreground,claude
+124,?,?,window panes on olive doors too small/ambiguous to count,claude
+7,1,1,,claude
+228,?,?,light-wrapped pillars hard to separate at thumbnail size,claude
+213,?,?,gouges on right of bench back too small to count reliably,claude
+99,1,1,,claude
+110,?,1,two hangers but each has a straight and a curved wire (about 4 wires); 3 is false either way,claude
+155,1,1,,claude
+245,?,?,only about 3 vases clearly visible; one may be hidden behind horse statue,claude
+196,1,1,,claude
+0,1,1,,claude
+178,?,?,boulder count ambiguous; roughly 5 depending on segmentation,claude
+114,1,1,,claude
+68,1,1,,claude
+184,?,?,graffiti tag letters illegible at thumbnail size,claude
+246,1,1,,claude
+58,1,1,,claude
+151,0,0,counted about 4 concrete pillars not 3,claude
+26,1,1,,claude
+81,1,1,,claude
+231,?,?,about 5-6 faint shelf holes; cannot count exactly,claude
+5,0,1,8 portholes (two rows of 4) not 4; 5 is still false,claude
+6,0,1,no piles of leaves; only scattered leaves and a NO DUMPING tile,claude
+237,1,1,,claude
+284,1,1,,claude
+395,1,1,,claude
+466,1,1,,claude
+455,1,1,,claude
+445,1,1,,claude
+266,1,1,,claude
+315,1,1,,claude
+280,1,1,,claude
+376,1,1,,claude
+444,1,1,,claude
+365,1,1,,claude
+370,1,1,,claude
+416,1,1,,claude
+347,1,1,,claude
+451,?,?,bushes sit at the base of and among the roadside trees; neither clearly left nor right of them,claude
+303,1,1,,claude
+274,1,1,,claude
+374,1,1,,claude
+257,1,1,,claude
+478,1,1,,claude
+463,1,1,,claude
+349,?,0,next-to is symmetric so B is the same relation as A; handles are across the hallway so A itself is dubious,claude
+360,1,1,,claude
+405,1,1,,claude
+495,1,1,,claude
+446,1,1,,claude
+250,0,1,pole stands in front of the autorack car near center-right; it is not to the right of the wagon,claude
+428,?,?,gravel is heaped around both balls; no clear one-sided push visible,claude
+364,1,?,main tree reflection is left/near but other tree reflections also appear at far right,claude
+318,1,?,rectangular buildings also stand left of the skyscraper; referent ambiguous,claude
+434,?,?,cement truck is roughly alongside/slightly ahead; in front vs behind is frame-ambiguous (farther from camera = behind in viewer frame),claude
+496,1,1,,claude
+308,1,1,,claude
+401,?,?,no distinct gazebo visible; only a vine-covered entry/porch attached to the house,claude
+276,?,?,sculpture is roughly centered; only the head is left of center,claude
+331,?,?,only one parking line visible at left; right side of van out of frame,claude
+481,1,1,,claude
+255,1,1,,claude
+256,1,0,pine branches also occupy the right side and the bottom-left corner so B also holds,claude
+487,1,1,,claude
+534,1,0,fox squirrel has gray back/tail with brown face and underparts; gray is also a fair description,claude
+645,1,1,,claude
+716,1,1,,claude
+705,1,0,sky is a printed blue backdrop of a model display; medium-dark blue so dark blue is about as acceptable as clear blue,claude
+695,1,1,,claude
+516,1,1,,claude
+565,1,1,,claude
+530,1,1,,claude
+626,1,1,,claude
+694,1,1,,claude
+615,1,1,,claude
+620,1,0,squirrel is medium gray-brown; light vs dark gray is not separable,claude
+666,1,1,,claude
+597,?,?,image shows a yellow fire hydrant and round drain cover; no clear metal square around a cylinder; also spatial rather than attribute,claude
+701,1,1,,claude
+553,1,1,,claude
+524,1,0,pavers are a gray-beige taupe; gray is equally acceptable,claude
+624,1,1,,claude
+507,1,1,,claude
+728,1,1,,claude
+713,1,1,,claude
+599,1,1,,claude
+610,1,1,,claude
+655,1,1,,claude
+745,?,0,plush dog head is elongated and rounded; neither triangular nor round is clearly right,claude
+696,1,1,,claude
+500,1,1,,claude
+678,1,1,,claude
+614,1,1,,claude
+568,1,1,,claude
+684,1,1,,claude
+746,1,1,,claude
+558,1,1,,claude
+651,?,?,reins on the small pegasus on the screen are too small to make out; colour cannot be told,claude
+526,1,1,,claude
+581,0,1,lion is dark black chrome reflecting pink and gold; shiny but not silver,claude
+731,1,1,,claude
+505,1,1,,claude
+506,1,1,,claude
+737,1,1,,claude
+784,?,?,black spray paint over stickers is illegible scribble at 640px; cannot confirm ALEA vs ALEX,claude
+895,1,1,,claude
+966,1,1,,claude
+955,?,?,no JW MARRIOTT lettering legible on any building at this resolution (glare/haze),claude
+945,1,1,,claude
+766,?,?,no sign reading U visible; only partial text ...N LABS on roof edge at bottom right,claude
+815,1,1,,claude
+780,?,?,clock hands roughly at 10 and 9 but minute-level 10:45 vs 10:46 not resolvable; hour hand position not clearly near 11,claude
+876,1,1,,claude
+944,1,1,letter is rotated; reads as W (could be M from other orientation),claude
+865,1,1,full sticker text is Bottom Line Equipment LLC,claude
+870,1,1,CHEVROLET is on a blue dealership sign,claude
+916,1,1,,claude
+847,1,1,,claude
+951,1,1,,claude
+803,1,1,,claude
+774,1,1,visible letters are la's,claude
+874,1,1,,claude
+757,1,1,,claude
+978,1,1,text is on ring ropes/padding,claude
+963,1,1,,claude
+849,1,1,,claude
+860,1,1,,claude
+905,1,1,image has mixed case All vs ALL,claude
+995,1,1,,claude
+946,1,1,,claude
+750,1,1,,claude
+928,?,1,small red inverted triangle is a yield sign but its text is unreadable; clearly not a STOP octagon,claude
+864,1,1,,claude
+818,1,1,,claude
+934,?,?,inscription below GEORGE WASHINGTON too small/worn to read; date digit 3 vs 4 unresolvable,claude
+996,1,1,,claude
+808,1,1,,claude
+901,1,1,TOW AWAY ZONE FIRE LANE is on the lower no-parking sign; top signage is SUTTON HALL,claude
+776,1,1,,claude
+831,1,1,,claude
+981,0,1,no STOP sign visible; only mailboxes and a tiny distant yellow sign; neither STOP nor GO readable,claude
+755,0,1,no STOP sign visible; image is a dumpster with faded stencils and small DANGER/WARNING labels,claude
+756,1,1,white shirt text is faint but reads WESTGATE LAS VEGAS,claude
+987,1,1,,claude
